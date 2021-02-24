@@ -7,7 +7,15 @@ We need to install openedx-scorm-xblock on both lms and studio container. After 
 "X_FRAME_OPTIONS": "SAMEORIGIN"
 ```
 
-Create shareable volume for SCORM course on both LMS and studio. We have a [devstack branch](https://github.com/philanthropy-u/devstack/tree/SCORM-master) that is already doing that, either pull that branch or if you would like following are small steps you can follow to create shareable volume.
+Create shareable volume for SCORM course on both LMS and studio. We have a [devstack branch](https://github.com/philanthropy-u/devstack/tree/SCORM-master) that is already doing that, either pull that branch or if you would like, you can create shareable volume.
+
+In devstack/docker-compose.yml add following code changes.
+1. Add `scorm-volume:/edx/var/edxapp/uploads/scorm` in volume of lms service
+2. Add `scorm-volume:/edx/var/edxapp/media/scorm` in volume of studio service
+3. Add `scorm-volume` in volumes at end of file.
+
+
+
 
 
 
