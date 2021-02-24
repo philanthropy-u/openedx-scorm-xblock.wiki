@@ -1,1 +1,2 @@
-Welcome to the openedx-scorm-xblock wiki!
+# SCORM XBlock configuration issues and their solutions
+
